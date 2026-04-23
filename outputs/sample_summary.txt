@@ -1,0 +1,11 @@
+Cryptocurrency Whale Tracker - Sample Insight Preview
+====================================================
+
+- Whale threshold (top 1%) isolates unusually large Ethereum transfers.
+- A small set of sender wallets contributes a high share of whale transactions.
+- Receiver behavior indicates whether whales are targeting concentrated or distributed wallets.
+- Binance-linked receiver transactions are detected and counted.
+- High-fee whale transfers highlight potentially urgent or high-priority movements.
+- Block-wise whale counts provide a trend proxy in the absence of timestamps.
+
+Note: This is a sample preview for viva/demo context. Actual values depend on the loaded dataset.
